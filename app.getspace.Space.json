@@ -97,8 +97,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://space-linux.s3.eu-west-1.amazonaws.com/releases/space_5.3.0.tar.xz",
-          "sha256": "698336944cb4a224f0d431be1bb99ef8b79cd8c97dbeac9d0a3b52f4ff3ea34a",
+          "url": "https://space-linux.s3.eu-west-1.amazonaws.com/releases/space_5.3.1.tar.xz",
+          "sha256": "da05f1e52858d92dc7e6d8b4826b20850a2f2d2da87d6677364ebd907e952245",
           "dest": "space"
         }
       ]
